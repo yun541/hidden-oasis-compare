@@ -34,7 +34,7 @@ small.foot{display:block;color:var(--sub);font-size:13px;margin:20px 0 40px}
 <script>{
 const PAGES = [
   { path: "", name: "홈", items: [
-      ["1", "첫 화면 바로 아래 운영 매장 사진 8장('지금 문을 연 매장들', 영등포점 드라이브 사진 추가·간격 넓힘 · 영등포·여주대·김포구래·용인동백·성남직영 사진 교체)"],
+      ["1", "첫 화면 바로 아래 운영 매장 사진 8장('지금 문을 연 매장들', 영등포점 드라이브 사진 추가·간격 넓힘 · 불당·영등포·성남은 외관·플랜테리어, 경안·여주대·용인동백·김포구래는 실내 사진)"],
       ["1", "고객·점주 카드, 운영 기준 3줄, 하단 안내 4줄에 사진 추가 (홈 사진 7장 → 30장)"],
       ["1", "첫 화면: 크로플 사진 배경 + 주황색 오버레이"],
       ["1", "크로플이 아닌 사진·어두운 옛 홀 사진을 포장 크로플·밝은 매장 사진으로 교체"],
@@ -91,7 +91,7 @@ function render(){
   tabs.querySelectorAll("button").forEach((b,i)=>b.setAttribute("aria-pressed",i===cur));
   modes.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===mode));
   document.getElementById("memo").innerHTML=`<h2>${p.name} — 바뀐 점</h2><ol>${p.items.map(([n,t])=>`<li><b>회의 ${n}</b>${t}</li>`).join("")}</ol><p>${p.note}</p>`;
-  document.getElementById("b").src=`img/before-${k}.jpg`; document.getElementById("a").src=`img/after-${k}.jpg?v=1217k`;
+  document.getElementById("b").src=`img/before-${k}.jpg`; document.getElementById("a").src=`img/after-${k}.jpg?v=1221a`;
   document.getElementById("zones").innerHTML=ZONES[k].map(([n,y,h],i)=>`<div class="zone" id="${k}-${i+1}" role="img" aria-label="${p.name} › ${n}" style="top:${y/12.8}cqw;height:${h/12.8}cqw"></div>`).join("");
   document.querySelector(".before").classList.toggle("hide",mode==="after");
   document.querySelector(".after").classList.toggle("hide",mode==="before");
